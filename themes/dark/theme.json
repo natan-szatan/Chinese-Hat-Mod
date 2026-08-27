@@ -1,0 +1,31 @@
+{
+  "name": "dark",
+  "description": "An even darker theme for a truly black listening experience.",
+  "version": "1.0.0",
+  "author": "Spicetify contributors",
+  "colors": {
+    "main": "#0a0a0a",
+    "sidebar": "#0f0f0f",
+    "player": "#111111",
+    "card": "#1a1a1a",
+    "shadow": "#000000",
+    "selected-row": "#222222",
+    "button": "#bb86fc",
+    "button-active": "#ce93d8",
+    "button-disabled": "#2c2c2c",
+    "tab-active": "#ffffff",
+    "notification": "#cf6679",
+    "text": "#eaeaea",
+    "subtext": "#8a8a8a",
+    "text-input": "#ffffff",
+    "misc": "#bb86fc"
+  },
+  "font": {
+    "family": "Circular, Helvetica, Arial, sans-serif",
+    "size": "16px"
+  },
+  "background": {
+    "type": "solid",
+    "color": "#0a0a0a"
+  }
+}

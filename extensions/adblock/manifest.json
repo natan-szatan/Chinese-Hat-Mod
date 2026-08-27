@@ -1,0 +1,12 @@
+{
+  "name": "adblock",
+  "version": "1.0.0",
+  "description": "Blocks audio advertisements in the Spotify desktop client.",
+  "authors": ["Spicetify contributors"],
+  "tags": ["adblock", "ads", "utility"],
+  "preview": {
+    "defaultGradient": true,
+    "gradientColor": "#1db954"
+  },
+  "main": "script.js"
+}

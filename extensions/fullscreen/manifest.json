@@ -1,0 +1,8 @@
+{
+  "name": "fullscreen",
+  "version": "1.0.0",
+  "description": "Adds a button to toggle the Spotify client into fullscreen mode.",
+  "authors": ["Spicetify contributors"],
+  "tags": ["fullscreen", "ui", "utility"],
+  "main": "script.js"
+}

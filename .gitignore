@@ -1,0 +1,31 @@
+# Build artifacts
+target/
+**/*.rs.bk
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Marketplace build output
+marketplace/dist/
+marketplace/build/
+marketplace/.cache/
+
+# Spicetify local config
+config-xpui.ini
+spicetify-data/
+*.spicetify-backup
+
+# Environment / editor
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,8 @@
+{
+  "name": "history",
+  "version": "1.0.0",
+  "description": "Records your listening history locally so you can revisit tracks you played.",
+  "authors": ["Spicetify contributors"],
+  "tags": ["history", "utility", "playback"],
+  "main": "script.js"
+}

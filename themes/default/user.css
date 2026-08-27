@@ -1,0 +1,22 @@
+/* default theme — user.css overrides */
+
+:root {
+  --spicetify-main: #121212;
+  --spicetify-accent: #1db954;
+}
+
+body {
+  background-color: var(--spicetify-main);
+}
+
+/* Make the accent color stand out on buttons and links */
+.main-actionBar-accentButton,
+.main-connectBar-connectBar {
+  background-color: var(--spicetify-accent) !important;
+  color: #121212 !important;
+}
+
+/* Subtle hover highlight on cards */
+.main-card-card:hover {
+  background-color: #1a1a1a !important;
+}

@@ -1,0 +1,31 @@
+{
+  "name": "light",
+  "description": "A bright, clean light theme.",
+  "version": "1.0.0",
+  "author": "Spicetify contributors",
+  "colors": {
+    "main": "#ffffff",
+    "sidebar": "#f7f7f7",
+    "player": "#ffffff",
+    "card": "#efefef",
+    "shadow": "#d0d0d0",
+    "selected-row": "#e0e0e0",
+    "button": "#1db954",
+    "button-active": "#1ed760",
+    "button-disabled": "#cfcfcf",
+    "tab-active": "#121212",
+    "notification": "#ba1a1a",
+    "text": "#121212",
+    "subtext": "#5a5a5a",
+    "text-input": "#121212",
+    "misc": "#1db954"
+  },
+  "font": {
+    "family": "Circular, Helvetica, Arial, sans-serif",
+    "size": "16px"
+  },
+  "background": {
+    "type": "solid",
+    "color": "#ffffff"
+  }
+}
